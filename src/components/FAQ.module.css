@@ -1,0 +1,38 @@
+.faqSection {
+  margin-top: 2.5rem;
+  background: #181818;
+  border-radius: 10px;
+  padding: 2rem;
+}
+
+.faqList {
+  margin-top: 1rem;
+}
+
+.faqItem {
+  margin-bottom: 1rem;
+}
+
+.faqQuestion {
+  background: none;
+  border: none;
+  color: #61dafb;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+  transition: color 0.2s;
+}
+
+.faqQuestion:hover,
+.faqQuestion[aria-expanded="true"] {
+  color: #fff;
+}
+
+.faqAnswer {
+  margin: 0.5rem 0 0 1rem;
+  color: #ccc;
+  font-size: 1rem;
+}
